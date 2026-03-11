@@ -78,3 +78,42 @@ This starter ships with a contact approval system: anyone who messages your agen
 ---
 
 Built with ❤️ by the OpenClaw community.
+
+## Notion setup
+
+The agent works best with a Notion workspace alongside the GitHub repo. You need three databases:
+
+### 📋 Tasks
+Tracks everything your agent is working on.
+
+| Field | Type | Options |
+|-------|------|---------|
+| Task | Title | — |
+| Status | Select | Backlog, In Progress, Waiting: Owner, Waiting: External, Blocked, Done |
+| Owner | Select | Agent, Owner |
+| Due | Date | — |
+| Notes | Text | — |
+
+### 🔁 Recurring Tasks
+Scheduled tasks your agent runs on a cadence (defined here, executed automatically).
+
+| Field | Type | Options |
+|-------|------|---------|
+| Task | Title | — |
+| Schedule | Select | Daily, Weekly, Monthly, Ad hoc |
+| Status | Select | Active, Paused |
+| Last Run At | Date | — |
+| Next Run At | Date | — |
+| Notes | Text | — |
+
+### 📚 Playbooks
+Knowledge base for your agent. Add pages for: About Me, Calendar Rules, Communication Style, Finance, Health, SOPs.
+
+| Field | Type | Options |
+|-------|------|---------|
+| Name | Title | — |
+| Category | Select | About Me, Calendar, Communication, Finance, Health, SOPs |
+| Edited At | Date | — |
+| Notes | Text | — |
+
+Once created, share all three databases with your Notion integration and add the database IDs to your TOOLS.md.
