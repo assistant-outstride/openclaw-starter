@@ -1,0 +1,38 @@
+{
+  "contacts": [
+    {
+      "id": "owner",
+      "name": "Your Name Here",
+      "scope": "owner",
+      "status": "approved",
+      "approved_at": "2026-01-01",
+      "context": "Owner. Full access. No restrictions.",
+      "memory_ref": null,
+      "channels": {
+        "whatsapp": { "number": "+1234567890" },
+        "telegram": { "id": "YOUR_TELEGRAM_ID", "username": "yourusername" },
+        "email": { "addresses": ["you@email.com"] }
+      }
+    },
+    {
+      "id": "example-friend",
+      "name": "Example Friend",
+      "scope": "personal-contact",
+      "status": "approved",
+      "approved_at": "2026-01-01",
+      "context": "Close friend. Warm, casual tone. OK to discuss plans and social stuff. No business details or financials.",
+      "memory_ref": "example-friend",
+      "channels": {
+        "whatsapp": { "number": "+0987654321" },
+        "email": {}
+      }
+    }
+  ],
+  "default_hold_message": "Hi! I'm [NAME]'s assistant. I'll let them know you reached out. 🙂",
+  "scope_definitions": {
+    "owner": "Full access, no restrictions",
+    "general-admin": "Scheduling, basic info, logistics. No documents, financials, or personal info.",
+    "personal-contact": "Friendly, warm tone. Help with scheduling/coordination. No business details, no financials.",
+    "professional-contact": "Professional tone. Work topics only. No financials or private info."
+  }
+}

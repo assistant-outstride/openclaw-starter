@@ -1,0 +1,33 @@
+# Personal / sensitive files — never commit these
+MEMORY.md
+SOUL.md
+USER.md
+IDENTITY.md
+TOOLS.md
+
+# Memory and personal data
+memory/
+data/contacts.json
+data/whatsapp-pending.json
+data/incidents.json
+data/memory-inbox.json
+
+# Credentials and secrets
+.env
+*.key
+*.token
+credentials/
+secrets/
+
+# Logs and temp files
+*.log
+.connect.pid
+.connect.log
+.watchdog.log
+__pycache__/
+*.pyc
+node_modules/
+
+# OS
+.DS_Store
+Thumbs.db
